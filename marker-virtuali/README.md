@@ -1,6 +1,6 @@
 # Marker virtuali per un fotopiano dritto (Metashape Professional)
 
-Script del video di Metashape Facile "Fotopiano dritto con i marker virtuali" (link al video: [LINK VIDEO]).
+Script del video di Metashape Facile "Fotopiano dritto con i marker virtuali" ([guarda il video](https://youtu.be/YGyuCbEjytQ)).
 
 ## marker_virtuali.py · cosa cambiare per il tuo progetto
 
