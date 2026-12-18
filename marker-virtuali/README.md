@@ -26,8 +26,8 @@ Tutto quello che devi cambiare si trova nel blocco **DA CAMBIARE PER IL TUO PROG
 | 2 | `PRIMO` | Il nome del target all'estremo sinistro, guardando la facciata da fuori | Se metti quello di destra, il fotopiano si guarda da dentro (esce vuoto o capovolto) |
 | 3 | `OFFSET` | La distanza tra la linea dei target e il muro, in metri | 0 se i target sono incollati sul muro. Sposta solo lo zero delle coordinate, non l'immagine |
 | 4 | `QUOTA_H` | La quota dell'asse orizzontale, un numero tondo vicino alla base | Nel fotopiano la quota vera è Y + QUOTA_H |
-| 5 | `QUOTA_V1`, `QUOTA_V2` | Base e cima dell'asse verticale | Basta che siano diverse; meglio dentro l'altezza dell'edificio |
-| 6 | `PREFISSO` | Una sigla per facciata | Se nel chunk hai più facciate, evita di sovrascrivere i marker |
+| 4 | `QUOTA_V1`, `QUOTA_V2` | Base e cima dell'asse verticale | Basta che siano diverse; meglio dentro l'altezza dell'edificio |
+| 5 | `PREFISSO` | Una sigla per facciata | Se nel chunk hai più facciate, evita di sovrascrivere i marker |
 
 ## Come si lancia
 
